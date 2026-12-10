@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+    <meta charset="utf-8"
+      <title>Sistemes operatius</title>
+   </head>
+   <body>
+       <h1>Sistema operatiu (SO) <i>(genenerat per Deepseek)</i></h1>
+       <hr>
+       <p>Un sistema operatiu (SO) és el programari principal d'un ordinador o dispositiu electrònic
+que gestiona el maquinari i proporciona serveis als programes d'aplicació. És, en essència,
+l'intermediari entre l'usuari, les aplicacions i el maquinari.</p>
+
+<h2>Funcions principals</h2>
+<ul>
+<li> Gestió de processos: decideix quins programes s'executen i quan, i reparteix el
+temps del processador.</li>
+<li> Gestió de memòria: assigna i allibera memòria RAM als programes.</li>
+<li>Gestió d'emmagatzematge i fitxers: organitza dades en fitxers i carpetes
+(sistemes de fitxers).</li>
+<li>mitjançant controladors.</li>
+<li> Gestió d'usuaris i seguretat: controla permisos i accessos.</li>
+<li> Interfície d'usuari: ofereix una línia de comandes o un entorn gràfic (finestres,
+icones).</li>
+</ul>
+
+<h2>Exemples</h2>
+<ul>
+<li>Escriptori/servidors: Windows, macOS, Linux (Ubuntu, Fedora…), Unix.</li>
+<li>Mòbils: Android, iOS.</li>
+<li>Altres: sistemes incrustats (RTOS), servidors, etc.</li>
+</ul>
+
+<h2>Per què és important</h2>
+Sense sistema operatiu, cada programa hauria de parlar directament amb el maquinari,
+cosa que seria extremadament complexa. El SO simplifica això, permet executar diverses
+aplicacions alhora i fa que el maquinari siga fàcil d'utilitzar i segur.
+
+<h2> <a href="https://google.com">Ves a Google per a buscar més informació</a> </h2>
+
+
